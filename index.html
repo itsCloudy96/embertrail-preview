@@ -9,11 +9,10 @@
     <meta name="theme-color" content="#1a1612" />
     <meta
       name="description"
-      content="Embertrail — a tabletop-style company of heroes, by Cloudy. Preview build, no real purchases."
+      content="Embertrail — a tabletop-style company of heroes, by Cloudy."
     />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Embertrail" />
     <title>Embertrail</title>
     <link rel="icon" href="./favicon.svg" />
     <style>
@@ -23,41 +22,29 @@
         height: 100%;
         background: #120e0c;
       }
-      body {
-        display: flex;
-        flex-direction: column;
-        height: 100dvh;
-        max-height: 100dvh;
-        overflow: hidden;
-      }
-      #preview-banner {
-        flex: none;
-        box-sizing: border-box;
-        background: #3a2a12;
-        color: #f0d48a;
-        font: 700 11px/1.2 "Avenir Next", "Segoe UI", Helvetica, sans-serif;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        text-align: center;
-        padding: calc(6px + env(safe-area-inset-top, 0px)) 12px 6px;
-        border-bottom: 2px solid #1c140f;
-      }
-      #app {
-        flex: 1;
-        min-height: 0;
-        position: relative;
-      }
-      #phone {
-        height: 100% !important;
-        max-height: 100%;
-        margin-top: 0;
-      }
     </style>
-    <script type="module" crossorigin src="./assets/index-D64LnHEK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DLasBl5_.css" />
+    <script src="./preview-jest.js"></script>
+    <script type="module" crossorigin src="./assets/index-BEf24-wI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CWz0M1hG.css">
   </head>
   <body>
     <div id="preview-banner">Preview build, no real purchases</div>
+    <style>
+      body { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
+      #app { flex: 1; min-height: 0; display: flex; }
+      #phone { height: 100% !important; }
+      #preview-banner {
+        flex: none;
+        background: #3a2a12;
+        color: #f0d48a;
+        text-align: center;
+        font: 700 11px/1.3 "Avenir Next", "Segoe UI", sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: calc(8px + env(safe-area-inset-top)) 12px 8px;
+        border-bottom: 1px solid #1c140f;
+      }
+    </style>
     <div id="app"></div>
   </body>
 </html>
