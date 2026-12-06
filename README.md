@@ -1,6 +1,6 @@
 # Embertrail (preview)
 
-A phone preview of **Embertrail** 1.1.0, a tabletop-style company of heroes by Cloudy.
+A phone preview of **Embertrail** 2.0.0, a tabletop-style company of heroes by Cloudy.
 
 Open this page on a phone and play in the browser:
 
